@@ -19,7 +19,7 @@ node:        --rpc URL (default https://cyb.ai/pussy; env CYBER_RPC)
 key:         --spell FILE (env CYBER_SPELL; default $CYBER_HOME/spell, ~/.cyber/spell,
              then cyb's ~/cyb/spell or ~/cyb/mnemonic)   --hrp pussy|bostrom (address display)
 
-OWNER, TO, P, Q are 64 hex digits, or a text label hashed with hemera. T is a denom
+OWNER, TO, P, Q are 64 hex digits, or a text label hashed with hemera. T is a token's name
 (pussy, boot, hydrogen) or 64 hex digits. Every tx is signed with mudra NSIG1 over
 hemera("soft3/chain/sign/v1\0" || chain || tx) — the chain id is in the signature,
 so nothing signed for pussy is valid on bostrom. A snapshot holder whose pubkey the
