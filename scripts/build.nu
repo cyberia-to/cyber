@@ -57,7 +57,7 @@ def main [
 
 # Siblings contribute their markdown. Source code and data files render as
 # pages too (cyberia.blog carries them), but on cyber.page they would be
-# 1.4 GB of the 2.1 GB build and Netlify caps a deploy at 25,000 files.
+# 1.4 GB of the 2.1 GB build.
 def sibling-excludes [] {
     [
         "**/*.rs" "**/*.py" "**/*.ts" "**/*.tsx" "**/*.js" "**/*.mjs" "**/*.css"
